@@ -1,0 +1,15 @@
+# Logs e arquivos temporários
+*.log
+*.env
+.env
+
+# Ambientes virtuais Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
